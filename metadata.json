@@ -1,0 +1,8 @@
+{
+  "name": "Đấu Trường Thuật Toán & Tư Duy",
+  "description": "Trò chơi giải câu đố tư duy và thuật toán theo lượt có tính điểm XP, chuỗi thắng (combo) và giải thích từng bước.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
